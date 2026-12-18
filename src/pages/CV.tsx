@@ -12,7 +12,7 @@ const CV = () => {
 
   return (
     <main className="min-h-screen bg-background py-8 md:py-12">
-      <div className="print-hidden container mx-auto px-4 max-w-4xl flex justify-between items-center gap-4 mb-6">
+      <div className="print-hidden container mx-auto px-4 max-w-4xl flex flex-wrap justify-between items-center gap-4 mb-6">
         <Button asChild variant="outline">
           <a href="/"><ArrowLeft className="mr-2 w-4 h-4" /> Back to Portfolio</a>
         </Button>

@@ -1,46 +1,30 @@
-# Raymond Adebisi — Full-Stack Web & Mobile Developer
+# Raymond Adebisi — Frontend Developer
 
-A conversion-focused developer portfolio for **Raymond Adebisi (Rayechoz)**.
+Portfolio for **Raymond Adebisi**, a frontend developer building responsive React and Next.js web apps.
 
-## Services
+Live site: https://portiflio-delta.vercel.app/
 
-- Business websites and landing pages
-- React.js / Next.js web applications
-- Android & iOS mobile apps with Flutter
-- Admin dashboards and management systems
-- E-commerce, inventory and POS solutions
-- Firebase and Supabase integrations
-- API integration, debugging, responsive fixes and deployment support
+## Where things live
 
-## Selected live projects
+- `src/data/projects.ts` — all project content. Array order is display order; the first four entries are the featured "Selected work" cards and **Wurld must stay first**.
+- `src/components/ProjectMedia.tsx` — shows a real screenshot, or a text-only card when none exists.
+- `src/pages/CV.tsx` and `public/Raymond_Adebisi_Cv.pdf` — the `/cv` page and the PDF.
 
-| Project | Stack | Live Demo |
-| --- | --- | --- |
-| CampusMart | Next.js, Supabase | https://campus-mart-v10.vercel.app/ |
-| Inventory Management App | React, Vite, Firebase | https://inventory-app-one-gamma.vercel.app/ |
-| SwiftCart Management Tool | React, Firebase | https://stockpro-six.vercel.app/ |
-| Requirements Management Tool | React, Vite, Firebase | https://remt-60ae7.web.app/ |
+### Adding a link to a project
 
-## Tech stack
-
-React.js • Next.js • Vite • Tailwind CSS • Flutter • Dart • JavaScript • TypeScript • Firebase • Supabase
-
-## Contact
-
-**Email:** adebisiraymond16@gmail.com  
-**Phone / WhatsApp:** +234 813 467 3262  
-**GitHub:** https://github.com/Ayray23  
-**Portfolio:** https://portiflio-delta.vercel.app/
+Only links that have been opened signed-out (on a phone-sized viewport for demos) belong in `live` or `source`. Anything unchecked goes in `pending`, which is never rendered. Do not use real school data, production accounts or credentials in screenshots or demos.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-Build for production:
+Checks:
 
 ```bash
+npm run lint
+npm run typecheck
 npm run build
 ```
